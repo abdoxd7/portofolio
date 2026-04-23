@@ -1,0 +1,23 @@
+.background {
+    color: brown;
+    font-style: italic;
+    inline-size: 100%;
+}
+
+.abdo2xd {
+    color: yellowgreen;
+    font-style: unset;
+    background-color: blanchedalmond;
+    width: 30%;
+}
+
+.ag {
+    color: blueviolet;
+}
+
+.ad {
+    color: rgb(255, 255, 255);
+    background-color: rgb(7, 7, 7);
+    width: 25%;
+    height: 100%;
+}
